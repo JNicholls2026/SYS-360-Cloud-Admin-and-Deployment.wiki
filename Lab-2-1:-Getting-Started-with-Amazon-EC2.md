@@ -38,3 +38,31 @@ cd directoryKeyFileIsLocated
 
 ssh -i .\keyFile.pem ec2-user@publicIPv4Address
 ```
+
+**Deliverable-2: Submit Screenshot showing successful connection**
+
+![{9E992754-09C2-41F6-81F7-89181A8AB431}](https://github.com/user-attachments/assets/aefcf76f-394b-40e8-bf57-1cc13aa2ece4)
+
+## Step 3: Clean up your instance
+
+### To terminate your instance
+
+Click on Instance ID:
+
+![{E4A632EE-C1DA-489D-8777-066A997C4023}](https://github.com/user-attachments/assets/68c38ebe-2145-4669-a5a2-d7c6c9bec282)
+
+Click Manage Instance State:
+
+![{A2A2805F-B1AB-4412-AE2B-D5D8E984ABE8}](https://github.com/user-attachments/assets/d6495fa1-ee01-4eff-8b8b-d55966453ff7)
+
+Click Terminate and Change State:
+
+![{CBAAF1B4-F4CF-479C-9012-FE110EC786E8}](https://github.com/user-attachments/assets/94effd59-50f0-4c82-b744-3e0343c0dded)
+
+Confirmation:
+
+![{57942FB9-ECE2-40F9-B2A2-4DE7E0E7BCC6}](https://github.com/user-attachments/assets/cdd76bc5-a9a3-40e7-b2fe-981471c9d944)
+
+**Deliverable-3: Submit Screenshot showing instance terminated in EC2 console**
+
+![{4A0E1607-3878-4130-84A0-6D1AC912FAA3}](https://github.com/user-attachments/assets/d3ac5aa8-a77b-4b05-bc33-3e6096daa0a5)
