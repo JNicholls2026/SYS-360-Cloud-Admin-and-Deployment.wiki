@@ -124,3 +124,11 @@ http:// publicIPAddress
 
 
 ![{8614AAC6-1B33-4F4B-9081-112CA9388E8C}](https://github.com/user-attachments/assets/11d93686-bcfa-41a0-bf9d-23a9c7dc2452)
+
+I had to change my distro to get this part to work:
+
+![{A1EAD021-929F-480C-98EC-EB3C9DCB9CE1}](https://github.com/user-attachments/assets/ac0d4ffe-b339-4e7d-aedc-fb327fcfa4a9)
+
+Deliverable-3: Submit screenshot of successful ssh auth to server from your new user
+
+![{F2662FBE-4D2A-42C5-BF4A-6B93FCD6BBB9}](https://github.com/user-attachments/assets/a381059b-4b83-4ead-b216-1fe915df0dca)
