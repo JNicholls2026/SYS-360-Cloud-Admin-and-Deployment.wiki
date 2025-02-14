@@ -5,3 +5,5 @@
 ### [[Module 3 - Cloud Data Security I]]
 
 ### [[Module 4 - Cloud Data Security II]]
+
+### [[Module 5 - Cloud Platform and Infrastructure Security]]
