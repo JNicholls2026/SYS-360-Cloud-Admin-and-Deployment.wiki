@@ -8,4 +8,4 @@
 
 ### [[Module 5 - Cloud Platform and Infrastructure Security]]
 
-### [[Module 6 - cloud Risks]]
+### [[Module 6 - Cloud Risks]]
