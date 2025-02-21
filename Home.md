@@ -7,3 +7,5 @@
 ### [[Module 4 - Cloud Data Security II]]
 
 ### [[Module 5 - Cloud Platform and Infrastructure Security]]
+
+### [[Module 6 - cloud Risks]]
