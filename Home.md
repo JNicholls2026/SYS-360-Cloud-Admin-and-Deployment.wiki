@@ -9,3 +9,5 @@
 ### [[Module 5 - Cloud Platform and Infrastructure Security]]
 
 ### [[Module 6 - Cloud Risks]]
+
+### [[Module 8 - Cloud Operational Security I]]
