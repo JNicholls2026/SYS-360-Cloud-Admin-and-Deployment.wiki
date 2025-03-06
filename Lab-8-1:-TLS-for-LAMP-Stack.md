@@ -76,6 +76,9 @@ If a page loads, it means that you have successfully configured TLS on your serv
 
 9. **SUBMIT: Screenshot of your site loaded in a browser - with the HTTPS and address of your server visible**
 
+
+![{8030AA9C-C702-42CE-9D3A-7E167EAED562}](https://github.com/user-attachments/assets/7e97a815-ac7b-41f6-8866-e185b7d31710)
+
 ## Step 2: Test and harden your TLS Server
 
 On the [Qualys SSL Lab Links to an external site.](https://www.ssllabs.com/ssltest/)site, enter the Public DNS  name of your server, (e.g. https://ec2-54-210-91-192.compute-1.amazonaws.com/)
@@ -89,6 +92,8 @@ Though the overview shows that there are Trust issues as you used a self-signed 
 * Old TLS versions are supported.
 
 * Forward secrecy is not fully supported.
+
+![{BA29B4B2-B6CE-4B31-9136-F43BFE0CC26F}](https://github.com/user-attachments/assets/397cde53-3722-4ca4-a75c-a87b397dfa2d)
 
 ### To correct and future-proof the TLS configuration
 
@@ -156,3 +161,5 @@ systemctl restart httpd
 5. Test your server again on Qualys SSL Labs, you may see that some of the warnings are gone.
 
 6. **Submit: Screenshot of your Qualys SSL Lab Report**
+
+![{2404C958-D73F-464B-AF89-989C443F83A0}](https://github.com/user-attachments/assets/c8bdb7c5-28c0-4a5b-af2d-09e3c44c9244)
