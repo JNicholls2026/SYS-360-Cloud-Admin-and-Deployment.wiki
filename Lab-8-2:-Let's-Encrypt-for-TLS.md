@@ -110,3 +110,7 @@ IMPORTANT NOTES:
 8. Copy the configurations at httpd-le-ssl.conf to conf.d/ssl.conf
 
 9. You should now be able to reach your website at https://www.your-duckdns-name from any browser with no certificate warnings or error.
+
+**SUBMIT: Screenshot showing your web browser with you encrypted (https/lock visible) and hostname in address bar**
+
+![{F08B6E43-BF1A-40E2-9539-9C53E2F6DA07}](https://github.com/user-attachments/assets/9bd37fef-0aec-4482-8fb1-fe35ba88ca83)
