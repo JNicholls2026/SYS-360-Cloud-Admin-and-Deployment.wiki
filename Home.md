@@ -10,4 +10,6 @@
 
 ### [[Module 6 - Cloud Risks]]
 
+### [[Module 7 - Cloud Application Security I]]
+
 ### [[Module 8 - Cloud Operational Security I]]
