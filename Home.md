@@ -13,3 +13,5 @@
 ### [[Module 7 - Cloud Application Security I]]
 
 ### [[Module 8 - Cloud Operational Security I]]
+
+### [[Module 9 - Cloud Operational Security II]]
