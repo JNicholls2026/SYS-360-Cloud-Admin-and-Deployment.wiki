@@ -40,6 +40,8 @@ To create a VPC using the Your VPC menu
 
 7. Screenshot of your new VPC:
 
+![{CD4393CF-2408-4B77-9A14-9AB3DAD9E8CF}](https://github.com/user-attachments/assets/5dc9302f-72d8-4350-95ae-eafc7f0263fc)
+
 ## View information about your VPC
 
 After you've created the VPC, you can view information about the subnet, the internet gateway, and the route tables. The VPC that you created has two route tables — a main route table that all VPCs have by default, and a custom route table that was created by the wizard. The custom route table is associated with your subnet, which means that the routes in that table determine how the traffic for the subnet flows. If you add a new subnet to your VPC, it uses the main route table by default.
@@ -52,11 +54,11 @@ To view information about your VPC
 
 3. In the navigation pane, choose Subnets. The console displays the subnet that was created when you created your VPC. You can identify the subnet by its name in Name column, or you can use the VPC information that you obtained in the previous step and look in the VPC column.
 
-SCREENSHOT
+![{F2F60ECA-2245-4ACC-A720-8C4FF53F0023}](https://github.com/user-attachments/assets/9a4ddd92-edce-44e5-90bb-98dbe91cfbd5)
 
 4. In the navigation pane, choose Internet Gateways. You can find the internet gateway that's attached to your VPC by looking at the VPC column, which displays the ID and the name (if applicable) of the VPC.
 
-SCREENSHOT
+![{5D73BC81-9F8F-4EC0-B8D4-D9B28F653545}](https://github.com/user-attachments/assets/d4fc3ba6-2024-4f65-ac1b-ab731fcf8a0f)
 
 5. In the navigation pane, choose Route Tables. Select the custom route table (the Main column displays No), and then choose the Routes tab to display the route information in the details pane:
 
@@ -64,7 +66,7 @@ SCREENSHOT
 
 * The other row shows the route that the Amazon VPC wizard added to enable traffic destined for the internet (0.0.0.0/0) to flow from the subnet to the internet gateway.
 
-SCREENSHOT
+![{0EABF9F7-0302-462C-BDCA-51CF916A2732}](https://github.com/user-attachments/assets/6f40f8a1-1734-486c-ba4f-a769c283f947)
 
 6. Select the main route table. The main route table has a local route, but no other routes.
 
@@ -102,7 +104,7 @@ To launch an EC2 instance into a VPC
 
 12. You will notice that no Public IP is assigned, so you cannot SSH into the system remotely
 
-SCREENSHOT
+![{5D058F50-1AD8-4C49-BD42-7BB3CBC65B08}](https://github.com/user-attachments/assets/f56dda1c-7062-42ab-a45b-4dfe49c9e466)
 
 ## Step 4: Assign an Elastic IP address to your instance
 
@@ -150,7 +152,7 @@ sudo systemctl status apache2
 
 4. From a browser, you should be able to browse to your new server!
 
-SCREENSHOT
+![{D134692B-3530-4DBB-A001-6B1B0518BBE9}](https://github.com/user-attachments/assets/8f120ed5-d1f9-4fdf-9503-4ec96c244a74)
 
 DNS
 
@@ -158,4 +160,4 @@ DNS
 
 2. It can take a bit to propagate across DNS
 
-SCREENSHOT
+![{EA941233-90BB-41BB-8B58-33656B407F6F}](https://github.com/user-attachments/assets/fa4fd93b-e2e8-44de-9823-d2c353d7f0e1)
