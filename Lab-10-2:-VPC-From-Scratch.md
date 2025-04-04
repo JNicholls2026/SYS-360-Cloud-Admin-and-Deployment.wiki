@@ -155,10 +155,20 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 
 1. New VPC Details
 
+![{A16C7EA9-FA53-4022-8859-BF4800B47A5E}](https://github.com/user-attachments/assets/b53daf3c-a650-4a51-b44a-144c31a23f9c)
+
 2. New Subnet Details
+
+![{D3F0767C-7EF2-457E-8FAC-E0209726746F}](https://github.com/user-attachments/assets/54754b3b-57e8-4ab7-b220-ed8f34a85574)
 
 3. New Routing Table Details
 
+![{1D6E91B5-89C4-4E0B-B710-F510D8A5B2E7}](https://github.com/user-attachments/assets/b6093fc3-d80d-4ca8-9175-b3d8771dbcb0)
+
 4. Pings from Private Instance (success to Public, Fail to Internet)
 
+![{F8874D22-FDB6-4307-AA2C-B39C5B02FE7D}](https://github.com/user-attachments/assets/0bef00ca-0242-4407-b15e-69f0fcecfc14)
+
 5. Pings from Public Instance (success to Private, Success to Internet)
+
+![{411E4BDF-9FCA-4633-BAD7-357124B40C42}](https://github.com/user-attachments/assets/cb65021c-3df3-4f7a-ae7d-ab4ee4c3a5d4)
