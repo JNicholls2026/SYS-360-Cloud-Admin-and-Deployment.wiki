@@ -15,3 +15,5 @@
 ### [[Module 8 - Cloud Operational Security I]]
 
 ### [[Module 9 - Cloud Operational Security II]]
+
+### [[Module 10 - Virtual Private Cloud]]
